@@ -1,0 +1,65 @@
+# Node modules
+node_modules/
+.pnp/
+.pnp.js
+
+# Bun cache
+bun.lockb
+/.bun
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Prisma
+prisma/migrations/
+*.db
+*.sqlite
+
+# Build output
+dist/
+build/
+
+# Coverage
+coverage/
+*.lcov
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*.bak
+
+# Docker
+docker-compose.override.yml
+*.dockerignore
+*.env.docker
+
+# VSCode / IDE
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Mac
+.AppleDouble
+.LSOverride
+
+# NPM / Yarn / Bun lock files (optional, keep if needed)
+# package-lock.json
+# yarn.lock
+# bun.lockb

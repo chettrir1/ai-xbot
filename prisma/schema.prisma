@@ -1,0 +1,37 @@
+generator client {
+  provider = "prisma-client-js"
+  previewFeatures = ["postgresqlExtensions"]
+}
+
+datasource db {
+  provider = "postgresql"
+  extensions = [vector]
+}
+
+model BotPersona {
+  id           String   @id @default(uuid())
+  name         String
+  systemPrompt String
+  examples     Json
+  active       Boolean  @default(true)
+}
+
+model TweetLog {
+  id        String   @id @default(uuid())
+  tweetId  String
+  text      String
+  type      String
+  createdAt DateTime @default(now())
+}
+
+model Memory {
+  id        String   @id @default(uuid())
+  content   String
+  embedding Unsupported("vector")
+  createdAt DateTime @default(now())
+}
+
+model OAuthToken {
+  id        String   @id @default(uuid())
+  encrypted String
+}
